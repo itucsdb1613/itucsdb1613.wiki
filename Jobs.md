@@ -1,5 +1,6 @@
 # Milestone 2
-Jobs Page Screenshots.
+Jobs Page Screenshot
+
 Merve Ecevit
 
 ***
