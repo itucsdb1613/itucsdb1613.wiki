@@ -2,7 +2,7 @@
 
 ## Milestone 4 
 
-### List Jobs (Select Operation)
+### List of Jobs (Select Operation)
 ![](https://raw.githubusercontent.com/itucsdb1613/itucsdb1613/master/static/images/wiki/jobs-2.png)
 ### Add Job Modal (Insert Operation)
 ![](https://raw.githubusercontent.com/itucsdb1613/itucsdb1613/master/static/images/wiki/jobs-5.png)
