@@ -15,7 +15,7 @@ UPDATE Table
 
 DELETE Table
 -> Delete Button
-![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/delete-button.png?raw=true)
+![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/delete_button.png?raw=true)
 
 ->After Delete
-![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/after-delete.png?raw=true)
+![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/after_delete.png?raw=true)
