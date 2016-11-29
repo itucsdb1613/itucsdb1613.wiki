@@ -17,6 +17,7 @@ The user Emre Özdil is deleted from the recommended users
 ##Added Connections of Current User 
 ![](http://web.itu.edu.tr/yurdakulgu/db53.PNG)
 When the "Go to Added Connections" is clicked all connections of logged in users are listed.
+When you click unfollow the user "Gamze Akyol", the change on the page can be seen below.
 
 ##Unfollow a connection 
 ![](http://web.itu.edu.tr/yurdakulgu/db54.PNG)
