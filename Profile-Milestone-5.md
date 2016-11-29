@@ -7,9 +7,9 @@ Emre Özdil
 New Sign Up Modal
 ![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/new_signup.png?raw=true)
 
-Specific Profile Page (/profile/<user_id>)
+Specific Profile Page (/profile/user_id)
 ->View
-![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/sprecific_profile.png?raw=true)
+![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/specific_profile.png?raw=true)
 
 ->Edit Buttons and Delete Button
 ![](http://web.itu.edu.tr/ozdile/images/itucsdb1613/edit_and_delete_buttons.png?raw=true)
