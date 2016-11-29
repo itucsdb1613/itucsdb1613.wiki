@@ -2,6 +2,8 @@
 
 ## Milestone 5
 
+### Print Jobs (Select from Jobs and Location Tables)
+![](https://raw.githubusercontent.com/itucsdb1613/itucsdb1613/master/static/images/wiki/job-12.png)
 ### Add Job Modal by Location (Insert into Jobs (with location_id) and Location Tables)
 ![](https://raw.githubusercontent.com/itucsdb1613/itucsdb1613/master/static/images/wiki/jobs-6.png)
 ### After Adding the Job
