@@ -29,13 +29,16 @@ When a user is added to favorites, button toggles to "Remove from your favorites
 
 ##Filtered Connections of Current User(User) 
 ![](http://web.itu.edu.tr/yurdakulgu/db55u.PNG)
-Only user type users are listed
+When "people" is clicked, the added connections are filtered by type. 
+Only user type users are listed.
 
 ##Filtered Connections of Current User(Company) 
 ![](http://web.itu.edu.tr/yurdakulgu/db56.PNG)
+When "connections" is clicked, the added connections are filtered by type. 
 Only company type users are listed
 
 ##Filtered Connections of Current User(University)
 ![](http://web.itu.edu.tr/yurdakulgu/db57.PNG)
+When "University" is clicked, the added connecctions are filtered by type. 
 Only university type users are listed
 
