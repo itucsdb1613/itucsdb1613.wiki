@@ -28,7 +28,7 @@ When the logged in user unfollows a user, the connection is deleted from added c
 When a user is added to favorites, button toggles to "Remove from your favorites"
 
 ##Filtered Connections of Current User(User) 
-![](http://web.itu.edu.tr/yurdakulgu/db55.PNG)
+![](http://web.itu.edu.tr/yurdakulgu/db55u.PNG)
 Only user type users are listed
 
 ##Filtered Connections of Current User(Company) 
