@@ -42,3 +42,9 @@ Only company type users are listed
 When "University" is clicked, the added connecctions are filtered by type. 
 Only university type users are listed
 
+###Added after Milestone 5
+![](http://web.itu.edu.tr/yurdakulgu/a.PNG)
+The user has 3 connections. If the button is clicked, a modal will be opened on the screen, which will list the users followed by the user Göksel Çoban. 
+![](http://web.itu.edu.tr/yurdakulgu/a1.PNG)
+
+
